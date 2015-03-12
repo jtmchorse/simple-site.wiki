@@ -1,1 +1,1 @@
-Sidebar page 1
+[Sidebar page 1](https://github.com/jtmchorse/simple-site/wiki#welcome-to-the-simple-site-wiki)
